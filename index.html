@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umut Yemek | Profesyonel Catering Hizmetleri</title>
+    <meta name="description" content="Umut Yemek ile en taze, lezzetli ve profesyonel catering hizmetlerini keşfedin. Özel etkinlikleriniz ve kurumsal yemek çözümleriniz için buradayız.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #e63946;
+            --secondary: #f1faee;
+            --accent: #457b9d;
+            --dark: #1d3557;
+            --light: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            transition: all 0.3s ease;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .btn-cta {
+            background: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 5%;
+            background: linear-gradient(135deg, rgba(29, 53, 87, 0.05) 0%, rgba(230, 57, 70, 0.05) 100%);
+            margin-top: 60px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            color: var(--dark);
+        }
+
+        .hero h1 span {
+            color: var(--primary);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 2rem;
+        }
+
+        /* Services Preview */
+        .services {
+            padding: 5rem 5%;
+            text-align: center;
+            background: white;
+        }
+
+        .services h2 {
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--dark);
+        }
+
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: var(--light);
+            padding: 2.5rem;
+            border-radius: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin: 1rem 0;
+            color: var(--primary);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 5%;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">
+            🍽️ Umut Yemek
+        </a>
+        <ul class="nav-links">
+            <li><a href="#hakkimizda">Hakkımızda</a></li>
+            <li><a href="#hizmetler">Hizmetlerimiz</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+        <a href="#teklif" class="btn-cta">Teklif Al</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Lezzetin <span>Profesyonel</span> Dokunuşu</h1>
+            <p>Kurumsal organizasyonlarınız, düğünleriniz ve özel etkinlikleriniz için en taze malzemelerle hazırlanan eşsiz lezzetler sunuyoruz.</p>
+            <a href="#hizmetler" class="btn-cta" style="display: inline-block; padding: 1rem 2rem; font-size: 1.1rem;">Hizmetlerimizi Keşfedin</a>
+        </div>
+    </section>
+
+    <section id="hizmetler" class="services">
+        <h2>Size Özel Çözümlerimiz</h2>
+        <div class="service-cards">
+            <div class="card">
+                <div style="font-size: 3rem;">🏢</div>
+                <h3>Kurumsal Catering</h3>
+                <p>Şirket toplantılarınız ve günlük ofis yemekleriniz için sağlıklı ve lezzetli menüler.</p>
+            </div>
+            <div class="card">
+                <div style="font-size: 3rem;">💍</div>
+                <h3>Özel Etkinlikler</h3>
+                <p>Düğün, nişan ve özel davetlerinizde unutulmaz bir lezzet deneyimi.</p>
+            </div>
+            <div class="card">
+                <div style="font-size: 3rem;">🍱</div>
+                <h3>Paket Yemek</h3>
+                <p>Hijyenik koşullarda hazırlanan, kapınıza kadar gelen sıcak paket yemek çözümleri.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Umut Yemek. Tüm hakları saklıdır.</p>
+    </footer>
+
+</body>
+</html>
